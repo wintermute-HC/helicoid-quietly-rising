@@ -7,6 +7,12 @@
 3. **組み上げ** — 学習した方策(生徒)が、シミュレーション上のロボット(Panda)で円環の外の石を一つずつ掴み、円環を越えて運び、構成どおりに積む
 4. **映像** — 構成の過程と組み上げを撮影し、字幕・音楽と合わせて一本の映像にする
 
+## 映像 / Film
+
+- **Helicoid, Quietly Rising (2026)** — https://www.youtube.com/watch?v=MnFYD8VXgho (英語版 / English version, 3:14)
+
+作者 / Author: Hiroshi Chitose (Sculptor and Landscape Architect), Interscale Inc.
+
 ## 構成
 
 ```
@@ -148,10 +154,10 @@ python3 film/bgm_synth_1010.py    # 音楽(full.wav)の合成
 ## 権利表示
 
 - **コード**: MIT License(`LICENSE` を参照)
-- **映像・字幕の文章(`film/screens.json` ほか)・音楽・構成記録(`compose/run02/`)**: All rights reserved.
+- **映像・字幕の文章(`film/screens.json` ほか)・音楽・構成記録(`compose/run02/`)**: © 2026 Hiroshi Chitose + Interscale Inc. All rights reserved.
 
 ---
 
 ## Summary (English)
 
-*Helicoid, Quietly Rising* turns a single line of words into a sculpture. Claude composes the rotations of a five-stone tower, checking its own rendered previews and revising them; a policy trained by imitation learning (behavior cloning + DAgger) then drives a simulated Panda arm to carry each stone from outside a ring and stack it inside. Acting alone, the final student policy (`policy/pol_r5.npz`) completed the tower in 43 of 44 unseen scenes. Developed and run on Google Colab (L4) with Python 3.10, mujoco 2.3.7, robosuite 1.4.1 and numpy<2. Code is MIT-licensed; the film, subtitle text, music and composition record (compose/run02/) are all rights reserved.
+*Helicoid, Quietly Rising* turns a single line of words into a sculpture. Claude composes the rotations of a five-stone tower, checking its own rendered previews and revising them; a policy trained by imitation learning (behavior cloning + DAgger) then drives a simulated Panda arm to carry each stone from outside a ring and stack it inside. Acting alone, the final student policy (`policy/pol_r5.npz`) completed the tower in 43 of 44 unseen scenes. Developed and run on Google Colab (L4) with Python 3.10, mujoco 2.3.7, robosuite 1.4.1 and numpy<2. Film: https://www.youtube.com/watch?v=MnFYD8VXgho. Code is MIT-licensed (Copyright (c) 2026 Hiroshi Chitose + Interscale Inc.); the film, subtitle text, music and composition record (compose/run02/) are not covered by the MIT License — © 2026 Hiroshi Chitose + Interscale Inc. All rights reserved.
