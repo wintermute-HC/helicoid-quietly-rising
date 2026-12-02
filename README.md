@@ -1,5 +1,7 @@
 # 螺旋体　静かに立ち上がる / Helicoid, Quietly Rising
 
+*English edition: https://github.com/wintermute-HC/helicoid-quietly-rising_en*
+
 一行の言葉から、Claude が 5 段の石の「回転の並び」を構成し、模倣学習で育てた方策がロボットアームを動かして、円環の外から石を運び、円環の中に静かに積み上げる作品です。
 
 1. **言葉** — 例:「静かに立ち上がる螺旋」
