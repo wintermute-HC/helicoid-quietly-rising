@@ -18,7 +18,7 @@
 次の他者の著作物は、このライセンスの対象外です。権利は各権利者にあります。 / The following third-party material is not covered by this license; all rights remain with the respective holders:
 
 - Niklas Luhmann, *Soziale Systeme* (Suhrkamp, 1984), S. 35 の引用と、その英訳 *Social Systems*, trans. J. Bednarz, Jr., with D. Baecker (Stanford University Press, 1995), p. 17
-- 河本英夫「第三世代システム——オートポイエーシス」『現代思想』1993年9月号 p.46 の図(映像中。著者の許諾を得て使用) / the figure from Hideo Kawamoto, "Third-Generation Systems: Autopoiesis," *Gendai Shisō*, Sept. 1993, p. 46 (shown in the film, used with the author's permission)
+- 河本英夫『現代思想』vol.21 no.10(1993年9月)p.46 の図(映像中。著者の許諾を得て使用) / the figure from Hideo Kawamoto, "Third-Generation Systems: Autopoiesis," *Gendai Shisō*, Sept. 1993, p. 46 (shown in the film, used with the author's permission)
 
 ## 条件の要約 / Summary of terms
 
