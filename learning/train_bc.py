@@ -1,5 +1,5 @@
 # 第1段の学習: 教材(円環座標の特徴量 → 先生の行動)から小型の方策(全結合3層)を学ぶ。成功したエピソードだけを使う。
-import sys, glob, json, numpy as np, torch, torch.nn as nn
+import os, sys, glob, json, numpy as np
 d, out = sys.argv[1], sys.argv[2]; epochs = int(sys.argv[3]) if len(sys.argv) > 3 else 40
 eps, good = [], []
 for part in d.split(","):                                   # 例: /content/bc_data2,/content/dagger1*3 (*3 = 3倍の重み)
@@ -8,6 +8,9 @@ for part in d.split(","):                                   # 例: /content/bc_d
     good += [e for e in E if len(e["X"]) and (bool(e["ok"]) or "dagger" in p)] * int(w)   # 介入の教材は先生の行動なので失敗回も使う
 print(f"episodes {len(eps)} / used(ok) {len(good)}", flush=True)
 nv = max(1, len(good)//10); tr_, va_ = (good[nv:], good[:nv]) if len(good) >= 10 else (good, good[:1])
+if os.environ.get("CHECK_ONLY") == "1":                    # 2026-11-12 追加: 読み込みだけ確かめて終了(学習はしない、何も書き出さない)
+    print(f"check train_samples {sum(len(e['X']) for e in tr_)} failed_used {sum(1 for e in good if not bool(e['ok']))}", flush=True); sys.exit(0)
+import torch, torch.nn as nn                                # 確認だけのときは torch を読み込まない
 cat = lambda L, k: np.concatenate([e[k] for e in L])
 Xt, At, Xv, Av = cat(tr_, "X"), cat(tr_, "A"), cat(va_, "X"), cat(va_, "A")
 mu, sd = Xt.mean(0), Xt.std(0) + 1e-6
