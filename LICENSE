@@ -1,21 +1,68 @@
-MIT License
+Helicoid, Quietly Rising — Academic Non-Commercial License (version 2026-12-02)
 
 Copyright (c) 2026 Hiroshi Chitose + Interscale Inc.
+All rights reserved, except as expressly granted below.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Licensed Material
+   "Licensed Material" means the source code (*.py, *.sh and other program
+   files) and the trained policy files (policy/) in this repository.
+   It does NOT include the Excluded Material listed in Section 5.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Grant
+   Subject to the conditions below, the copyright holders grant, free of
+   charge, to any person who is a student, faculty member, researcher or
+   staff member of a university, college, public research institute or
+   other non-profit research or educational institution, acting in that
+   capacity ("Academic User"), a non-exclusive, non-transferable,
+   revocable licence to use, copy, modify and distribute the Licensed
+   Material, solely for non-commercial academic research and teaching.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. Conditions
+   (a) Every copy and every modified version must keep the copyright
+       notice above and this licence in full.
+   (b) Modified versions may be distributed only to Academic Users, only
+       under this same licence, and with a clear notice of the changes made.
+   (c) Publications and presentations that use the Licensed Material must
+       cite: Hiroshi Chitose, "Helicoid, Quietly Rising" (2026),
+       https://github.com/wintermute-HC/helicoid-quietly-rising
+   (d) No commercial use. Commercial use includes, without limitation:
+       use by or on behalf of a for-profit entity; use in or for any
+       product, service or work that is sold, licensed or otherwise
+       provided for a fee; paid consulting or contract research; and use
+       to obtain commercial advantage or monetary compensation.
+
+4. Other Uses
+   Any use not expressly permitted by this licence, including any
+   commercial use and any use by persons who are not Academic Users,
+   requires the prior written permission of the copyright holders.
+   Enquiries: https://www.interscale-inc.com
+
+5. Excluded Material (All rights reserved; not licensed)
+   The following are NOT licensed under this licence or any other licence.
+   © 2026 Hiroshi Chitose + Interscale Inc. All rights reserved.
+   - the film "Helicoid, Quietly Rising" and all of its versions,
+     including https://www.youtube.com/watch?v=MnFYD8VXgho
+   - all images, including stills, renderings, title cards and figures
+   - the subtitle and on-screen text (film/screens.json, archive/screens_*.json)
+   - the music synthesized by film/bgm_synth_*.py
+   - the composition record (compose/run02/)
+   Third-party material quoted or shown in the film (the Niklas Luhmann
+   epigraph and its English translation by J. Bednarz, Jr., and the figure
+   by Hideo Kawamoto) remains with its respective rights holders.
+
+6. Termination
+   This licence terminates automatically if its conditions are breached.
+
+7. No Warranty
+   THE LICENSED MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES
+   OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+   ARISING FROM, OUT OF OR IN CONNECTION WITH THE LICENSED MATERIAL OR ITS
+   USE.
+
+8. Earlier Versions
+   Copies of this repository obtained before 2026-12-02 were distributed
+   under the MIT License, and those copies remain under it. This licence
+   applies to the repository from 2026-12-02 onward.

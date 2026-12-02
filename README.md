@@ -153,11 +153,13 @@ python3 film/bgm_synth_1010.py    # 音楽(full.wav)の合成
 
 ## 権利表示
 
-- **コード**: MIT License(`LICENSE` を参照)
-- **映像・字幕の文章(`film/screens.json` ほか)・音楽・構成記録(`compose/run02/`)**: © 2026 Hiroshi Chitose + Interscale Inc. Some rights reserved. [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)(対象と対象外は `LICENSE-CC-BY-NC-ND.md` を参照。ルーマンの引用・河本英夫の図など他者の著作物は対象外)
+- **コード(`*.py`・`*.sh` ほか)と学習済みの方策(`policy/`)**: Copyright (c) 2026 Hiroshi Chitose + Interscale Inc. 非営利の学術研究・教育に限り、大学・研究機関などに所属する学術関係者に、利用・複製・改変・配布を認めます(`LICENSE` を参照)。商用利用、その他の利用には書面による許諾が必要です。
+- **映像・画像・字幕の文章(`film/screens.json` ほか)・音楽・構成記録(`compose/run02/`)**: © 2026 Hiroshi Chitose + Interscale Inc. All rights reserved. 複製・配布を認めません。
+- 映像に引用・掲出したルーマンの言葉(英訳 J. Bednarz, Jr.)と河本英夫の図の権利は、各権利者にあります。
+- 2026年12月2日より前に取得されたこのリポジトリの写しは、MIT License のままです。
 
 ---
 
 ## Summary (English)
 
-*Helicoid, Quietly Rising* turns a single line of words into a sculpture. Claude composes the rotations of a five-stone tower, checking its own rendered previews and revising them; a policy trained by imitation learning (behavior cloning + DAgger) then drives a simulated Panda arm to carry each stone from outside a ring and stack it inside. Acting alone, the final student policy (`policy/pol_r5.npz`) completed the tower in 43 of 44 unseen scenes. Developed and run on Google Colab (L4) with Python 3.10, mujoco 2.3.7, robosuite 1.4.1 and numpy<2. Film: https://www.youtube.com/watch?v=MnFYD8VXgho. Code is MIT-licensed (Copyright (c) 2026 Hiroshi Chitose + Interscale Inc.); the film, subtitle text, music and composition record (compose/run02/) are © 2026 Hiroshi Chitose + Interscale Inc. Some rights reserved, licensed under CC BY-NC-ND 4.0 (see `LICENSE-CC-BY-NC-ND.md`; third-party material such as the Luhmann epigraph and the Kawamoto figure is excluded).
+*Helicoid, Quietly Rising* turns a single line of words into a sculpture. Claude composes the rotations of a five-stone tower, checking its own rendered previews and revising them; a policy trained by imitation learning (behavior cloning + DAgger) then drives a simulated Panda arm to carry each stone from outside a ring and stack it inside. Acting alone, the final student policy (`policy/pol_r5.npz`) completed the tower in 43 of 44 unseen scenes. Developed and run on Google Colab (L4) with Python 3.10, mujoco 2.3.7, robosuite 1.4.1 and numpy<2. Film: https://www.youtube.com/watch?v=MnFYD8VXgho. The code and trained policies are licensed only to academic users for non-commercial research and teaching (see `LICENSE`); the film, images, subtitle text, music and composition record (compose/run02/) are © 2026 Hiroshi Chitose + Interscale Inc. All rights reserved.
