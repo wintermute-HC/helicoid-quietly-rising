@@ -154,10 +154,10 @@ python3 film/bgm_synth_1010.py    # 音楽(full.wav)の合成
 ## 権利表示
 
 - **コード**: MIT License(`LICENSE` を参照)
-- **映像・字幕の文章(`film/screens.json` ほか)・音楽・構成記録(`compose/run02/`)**: © 2026 Hiroshi Chitose + Interscale Inc. All rights reserved.
+- **映像・字幕の文章(`film/screens.json` ほか)・音楽・構成記録(`compose/run02/`)**: © 2026 Hiroshi Chitose + Interscale Inc. Some rights reserved. [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)(対象と対象外は `LICENSE-CC-BY-NC-ND.md` を参照。ルーマンの引用・河本英夫の図など他者の著作物は対象外)
 
 ---
 
 ## Summary (English)
 
-*Helicoid, Quietly Rising* turns a single line of words into a sculpture. Claude composes the rotations of a five-stone tower, checking its own rendered previews and revising them; a policy trained by imitation learning (behavior cloning + DAgger) then drives a simulated Panda arm to carry each stone from outside a ring and stack it inside. Acting alone, the final student policy (`policy/pol_r5.npz`) completed the tower in 43 of 44 unseen scenes. Developed and run on Google Colab (L4) with Python 3.10, mujoco 2.3.7, robosuite 1.4.1 and numpy<2. Film: https://www.youtube.com/watch?v=MnFYD8VXgho. Code is MIT-licensed (Copyright (c) 2026 Hiroshi Chitose + Interscale Inc.); the film, subtitle text, music and composition record (compose/run02/) are not covered by the MIT License — © 2026 Hiroshi Chitose + Interscale Inc. All rights reserved.
+*Helicoid, Quietly Rising* turns a single line of words into a sculpture. Claude composes the rotations of a five-stone tower, checking its own rendered previews and revising them; a policy trained by imitation learning (behavior cloning + DAgger) then drives a simulated Panda arm to carry each stone from outside a ring and stack it inside. Acting alone, the final student policy (`policy/pol_r5.npz`) completed the tower in 43 of 44 unseen scenes. Developed and run on Google Colab (L4) with Python 3.10, mujoco 2.3.7, robosuite 1.4.1 and numpy<2. Film: https://www.youtube.com/watch?v=MnFYD8VXgho. Code is MIT-licensed (Copyright (c) 2026 Hiroshi Chitose + Interscale Inc.); the film, subtitle text, music and composition record (compose/run02/) are © 2026 Hiroshi Chitose + Interscale Inc. Some rights reserved, licensed under CC BY-NC-ND 4.0 (see `LICENSE-CC-BY-NC-ND.md`; third-party material such as the Luhmann epigraph and the Kawamoto figure is excluded).
